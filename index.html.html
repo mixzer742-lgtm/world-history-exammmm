@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ข้อสอบปลายภาค: ประวัติศาสตร์โลก ม.6</title>
+<style>
+    :root {
+        --primary-color: #2c3e50;
+        --secondary-color: #34495e;
+        --accent-color: #e67e22;
+        --success-color: #27ae60;
+        --bg-color: #f5f7fa;
+        --white: #ffffff;
+    }
+
+    body {
+        font-family: 'Sarabun', sans-serif;
+        background-color: var(--bg-color);
+        color: var(--primary-color);
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: var(--white);
+        padding: 40px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .header {
+        text-align: center;
+        border-bottom: 3px double var(--primary-color);
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+    }
+
+    .header h1 { margin: 0; font-size: 24px; }
+    .header h2 { margin: 5px 0; font-size: 18px; color: var(--secondary-color); }
+
+    .instructions {
+        background: #fff3e0;
+        padding: 15px;
+        border-left: 5px solid var(--accent-color);
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    .question-block {
+        margin-bottom: 25px;
+        padding: 15px;
+        border-radius: 8px;
+        transition: background 0.3s;
+    }
+
+    .question-block:hover {
+        background: #fdfdfd;
+    }
+
+    .question-text {
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 12px;
+        display: block;
+    }
+
+    .options {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-left: 20px;
+    }
+
+    .option {
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        cursor: default;
+    }
+
+    /* สไตล์สำหรับเฉลย */
+    .correct {
+        background-color: #d4edda !important;
+        border-color: var(--success-color) !important;
+        color: #155724 !important;
+        font-weight: bold;
+    }
+
+    .correct::after {
+        content: " ✅";
+    }
+
+    .footer {
+        margin-top: 50px;
+        text-align: center;
+        font-size: 0.9em;
+        color: #7f8c8d;
+        border-top: 1px solid #eee;
+        padding-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+        .options { grid-template-columns: 1fr; }
+        .container { padding: 20px; }
+    }
+
+    @print {
+        body { background: white; padding: 0; }
+        .container { box-shadow: none; max-width: 100%; }
+        .no-print { display: none; }
+    }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>ข้อสอบปลายภาค รายวิชาสังคมศึกษา (ประวัติศาสตร์โลก)</h1>
+        <h2>ระดับชั้นมัธยมศึกษาปีที่ 6 | จำนวน 40 ข้อ</h2>
+    </div>
+
+    <div class="instructions">
+        คำชี้แจง: ให้นักเรียนเลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว
+    </div>
+
+    <div id="exam-content">
+        <div class="question-block">
+            <span class="question-text">ข้อ 1. การปฏิวัติอุตสาหกรรมหมายถึงข้อใด</span>
+            <div class="options">
+                <div class="option">ก. การเปลี่ยนจากเกษตรกรรมเป็นการค้า</div>
+                <div class="option correct">ข. การเปลี่ยนจากแรงงานคนเป็นเครื่องจักร</div>
+                <div class="option">ค. การเปลี่ยนแปลงทางการเมือง</div>
+                <div class="option">ง. การล่าอาณานิคม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 2. การปฏิวัติอุตสาหกรรมเริ่มขึ้นครั้งแรกในทวีปใด</span>
+            <div class="options">
+                <div class="option">ก. เอเชีย</div>
+                <div class="option">ข. แอฟริกา</div>
+                <div class="option correct">ค. ยุโรป</div>
+                <div class="option">ง. อเมริกา</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 3. ประเทศใดเป็นต้นกำเนิดของการปฏิวัติอุตสาหกรรม</span>
+            <div class="options">
+                <div class="option">ก. ฝรั่งเศส</div>
+                <div class="option">ข. เยอรมนี</div>
+                <div class="option correct">ค. อังกฤษ</div>
+                <div class="option">ง. สหรัฐอเมริกา</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 4. การปฏิวัติอุตสาหกรรมเกิดขึ้นในศตวรรษใด</span>
+            <div class="options">
+                <div class="option">ก. ศตวรรษที่ 16</div>
+                <div class="option">ข. ศตวรรษที่ 17</div>
+                <div class="option correct">ค. ศตวรรษที่ 18</div>
+                <div class="option">ง. ศตวรรษที่ 19</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 5. ผลสำคัญของการปฏิวัติอุตสาหกรรมคือข้อใด</span>
+            <div class="options">
+                <div class="option correct">ก. ชนชั้นแรงงานเพิ่มขึ้น</div>
+                <div class="option">ข. ระบบศักดินาเข้มแข็ง</div>
+                <div class="option">ค. การเมืองมั่นคง</div>
+                <div class="option">ง. สงครามลดลง</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 6. การปฏิวัติอุตสาหกรรมระยะที่ 2 เกิดเด่นในประเทศใด</span>
+            <div class="options">
+                <div class="option">ก. อังกฤษ</div>
+                <div class="option">ข. ฝรั่งเศส</div>
+                <div class="option correct">ค. เยอรมนี</div>
+                <div class="option">ง. อิตาลี</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 7. พลังงานสำคัญในอุตสาหกรรมระยะที่ 2 คือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. ถ่านไม้</div>
+                <div class="option">ข. ถ่านหิน</div>
+                <div class="option correct">ค. น้ำมันและไฟฟ้า</div>
+                <div class="option">ง. พลังงานลม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 8. แนวคิดจักรวรรดินิยมมีเป้าหมายสำคัญคือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. เผยแพร่วัฒนธรรม</div>
+                <div class="option correct">ข. แสวงหาวัตถุดิบและตลาด</div>
+                <div class="option">ค. ส่งเสริมประชาธิปไตย</div>
+                <div class="option">ง. สร้างสันติภาพ</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 9. การล่าอาณานิคม (Colonization) หมายถึงข้อใด</span>
+            <div class="options">
+                <div class="option">ก. การทำสงครามภายในประเทศ</div>
+                <div class="option correct">ข. การยึดครองดินแดนของชาติอื่น</div>
+                <div class="option">ค. การรวมประเทศ</div>
+                <div class="option">ง. การค้าเสรี</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 10. จักรวรรดินิยมส่งผลกระทบต่อประเทศอาณานิคมอย่างไร</span>
+            <div class="options">
+                <div class="option">ก. เจริญก้าวหน้าอย่างอิสระ</div>
+                <div class="option correct">ข. สูญเสียอธิปไตย</div>
+                <div class="option">ค. มีเสถียรภาพทางการเมือง</div>
+                <div class="option">ง. ไม่มีผลกระทบ</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 11. แนวคิดสังคมนิยมเกิดขึ้นจากสาเหตุใด</span>
+            <div class="options">
+                <div class="option">ก. การล่าอาณานิคม</div>
+                <div class="option correct">ข. การปฏิวัติอุตสาหกรรม</div>
+                <div class="option">ค. สงครามโลก</div>
+                <div class="option">ง. การค้าเสรี</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 12. ชนชั้นใดเป็นฐานอำนาจสำคัญของแนวคิดสังคมนิยม</span>
+            <div class="options">
+                <div class="option">ก. ขุนนาง</div>
+                <div class="option">ข. ชนชั้นสูง</div>
+                <div class="option correct">ค. ชนชั้นแรงงาน</div>
+                <div class="option">ง. ชนชั้นนักบวช</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 13. เป้าหมายหลักของแนวคิดสังคมนิยมคือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. เพิ่มอำนาจกษัตริย์</div>
+                <div class="option correct">ข. ลดความเหลื่อมล้ำทางสังคม</div>
+                <div class="option">ค. สนับสนุนทุนนิยม</div>
+                <div class="option">ง. ส่งเสริมจักรวรรดินิยม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 14. เหตุการณ์ใดถือเป็นชนวนสำคัญของสงครามโลกครั้งที่ 1</span>
+            <div class="options">
+                <div class="option">ก. สงครามบอลข่าน</div>
+                <div class="option correct">ข. การลอบสังหารอาร์ชดยุกฟรานซ์ เฟอร์ดินานด์</div>
+                <div class="option">ค. วิกฤตโมร็อกโก</div>
+                <div class="option">ง. สงครามการค้า</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 15. ประเทศใดไม่อยู่ฝ่ายมหาอำนาจกลางในสงครามโลกครั้งที่ 1</span>
+            <div class="options">
+                <div class="option">ก. เยอรมนี</div>
+                <div class="option">ข. ออสเตรีย–ฮังการี</div>
+                <div class="option">ค. อิตาลี</div>
+                <div class="option correct">ง. ฝรั่งเศส</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 16. สงครามโลกครั้งที่ 1 สิ้นสุดในปีใด</span>
+            <div class="options">
+                <div class="option">ก. ค.ศ. 1914</div>
+                <div class="option">ข. ค.ศ. 1917</div>
+                <div class="option correct">ค. ค.ศ. 1918</div>
+                <div class="option">ง. ค.ศ. 1939</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 17. ผลสำคัญของสงครามโลกครั้งที่ 1 คือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. โโลกสงบถาวร</div>
+                <div class="option correct">ข. จักรวรรดิหลายแห่งล่มสลาย</div>
+                <div class="option">ค. ไม่มีผลกระทบ</div>
+                <div class="option">ง. ทุนนิยมสิ้นสุด</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 18. สนธิสัญญาที่ใช้ยุติสงครามโลกครั้งที่ 1 คือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. สนธิสัญญาเบาว์ริง</div>
+                <div class="option correct">ข. สนธิสัญญาแวร์ซายส์</div>
+                <div class="option">ค. สนธิสัญญานาโต</div>
+                <div class="option">ง. สนธิสัญญามาสทริชต์</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 19. สาเหตุสำคัญของสงครามโลกครั้งที่ 2 คือข้อใด</span>
+            <div class="options">
+                <div class="option correct">ก. ลัทธิฟาสซิสต์และนาซี</div>
+                <div class="option">ข. การค้าเสรี</div>
+                <div class="option">ค. การปฏิวัติวิทยาศาสตร์</div>
+                <div class="option">ง. แผนมาร์แชล</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 20. สงครามโลกครั้งที่ 2 สิ้นสุดในปีใด</span>
+            <div class="options">
+                <div class="option">ก. ค.ศ. 1940</div>
+                <div class="option">ข. ค.ศ. 1942</div>
+                <div class="option correct">ค. ค.ศ. 1945</div>
+                <div class="option">ง. ค.ศ. 1950</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 21. องค์กรใดก่อตั้งขึ้นเพื่อรักษาสันติภาพโลกหลังสงครามโลกครั้งที่ 2</span>
+            <div class="options">
+                <div class="option">ก. WTO</div>
+                <div class="option">ข. NATO</div>
+                <div class="option correct">ค. สหประชาชาติ (UN)</div>
+                <div class="option">ง. IMF</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 22. แผนมาร์แชลมีวัตถุประสงค์หลักคือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. สร้างกองทัพ</div>
+                <div class="option correct">ข. ฟื้นฟูเศรษฐกิจยุโรป</div>
+                <div class="option">ค. ขยายอาณานิคม</div>
+                <div class="option">ง. ป้องกันสงคราม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 23. แผนมาร์แชลเป็นนโยบายของประเทศใด</span>
+            <div class="options">
+                <div class="option">ก. อังกฤษ</div>
+                <div class="option">ข. ฝรั่งเศส</div>
+                <div class="option correct">ค. สหรัฐอเมริกา</div>
+                <div class="option">ง. รัสเซีย</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 24. เป้าหมายแฝงของแผนมาร์แชลคือข้อใด</span>
+            <div class="options">
+                <div class="option correct">ก. ต่อต้านคอมมิวนิสต์</div>
+                <div class="option">ข. สนับสนุนจักรวรรดินิยม</div>
+                <div class="option">ค. ยุติสงครามทันที</div>
+                <div class="option">ง. ขยายอาณานิคม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 25. สงครามเย็นหมายถึงข้อใด</span>
+            <div class="options">
+                <div class="option">ก. สงครามใช้อาวุธ</div>
+                <div class="option">ข. สงครามเศรษฐกิจ</div>
+                <div class="option correct">ค. การเผชิญหน้าทางอุดมการณ์โดยไม่รบตรง ๆ</div>
+                <div class="option">ง. สงครามโลก</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 26. ประเทศมหาอำนาจหลักในสงครามเย็นคือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. อังกฤษ – ฝรั่งเศส</div>
+                <div class="option">ข. เยอรมนี – ญี่ปุ่น</div>
+                <div class="option correct">ค. สหรัฐฯ – สหภาพโซเวียต</div>
+                <div class="option">ง. จีน – อินเดีย</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 27. NATO เป็นความร่วมมือด้านใด</span>
+            <div class="options">
+                <div class="option">ก. เศรษฐกิจ</div>
+                <div class="option">ข. การเมือง</div>
+                <div class="option correct">ค. การทหาร</div>
+                <div class="option">ง. วัฒนธรรม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 28. NATO ก่อตั้งขึ้นในปีใด</span>
+            <div class="options">
+                <div class="option">ก. ค.ศ. 1919</div>
+                <div class="option">ข. ค.ศ. 1939</div>
+                <div class="option correct">ค. ค.ศ. 1949</div>
+                <div class="option">ง. ค.ศ. 1955</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 29. WTO มีหน้าที่หลักคือข้อใด</span>
+            <div class="options">
+                <div class="option">ก. ควบคุมการเมืองโลก</div>
+                <div class="option correct">ข. ดูแลการค้าโลก</div>
+                <div class="option">ค. ดูแลความมั่นคง</div>
+                <div class="option">ง. ฟื้นฟูประเทศยากจน</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 30. สงครามการค้า (Trade War) หมายถึงข้อใด</span>
+            <div class="options">
+                <div class="option">ก. สงครามใช้อาวุธ</div>
+                <div class="option">ข. การแข่งขันด้านกีฬา</div>
+                <div class="option correct">ค. การตอบโต้ทางภาษีและการค้า</div>
+                <div class="option">ง. การล่าอาณานิคม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 31. ผลกระทบของสงครามการค้าคือข้อใด</span>
+            <div class="options">
+                <div class="option correct">ก. เศรษฐกิจโลกชะลอตัว</div>
+                <div class="option">ข. การค้าเสรีเพิ่มขึ้น</div>
+                <div class="option">ค. สันติภาพโลกมั่นคง</div>
+                <div class="option">ง. ไม่มีผล</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 32. ข้อใดเป็นผลดีของความร่วมมือระหว่างประเทศ</span>
+            <div class="options">
+                <div class="option">ก. เกิดสงครามมากขึ้น</div>
+                <div class="option correct">ข. แก้ปัญหาร่วมกันได้</div>
+                <div class="option">ค. ประเทศเล็กเสียเปรียบ</div>
+                <div class="option">ง. ลดบทบาทองค์การโลก</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 33. การปฏิวัติวิทยาศาสตร์ส่งผลสำคัญต่อโลกอย่างไร</span>
+            <div class="options">
+                <div class="option">ก. ทำให้ศาสนาหมดบทบาท</div>
+                <div class="option correct">ข. เกิดความรู้และเทคโนโลยีใหม่</div>
+                <div class="option">ค. ทำให้เกิดสงคราม</div>
+                <div class="option">ง. ทำให้เศรษฐกิจถดถอย</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 34. ข้อใดเป็นผลสืบเนื่องจากการปฏิวัติวิทยาศาสตร์</span>
+            <div class="options">
+                <div class="option correct">ก. การปฏิวัติอุตสาหกรรม</div>
+                <div class="option">ข. สงครามโลก</div>
+                <div class="option">ค. สงครามเย็น</div>
+                <div class="option">ง. จักรวรรดินิยม</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 35. ประเทศใดเป็นผู้นำโลกเสรีหลังสงครามโลกครั้งที่ 2</span>
+            <div class="options">
+                <div class="option">ก. อังกฤษ</div>
+                <div class="option">ข. ฝรั่งเศส</div>
+                <div class="option correct">ค. สหรัฐอเมริกา</div>
+                <div class="option">ง. จีน</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 36. ประเทศใดเป็นผู้นำค่ายคอมมิวนิสต์</span>
+            <div class="options">
+                <div class="option">ก. สหรัฐอเมริกา</div>
+                <div class="option">ข. อังกฤษ</div>
+                <div class="option">ค. ฝรั่งเศส</div>
+                <div class="option correct">ง. สหภาพโซเวียต</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 37. การรวมกลุ่มระหว่างประเทศมีประโยชน์อย่างไร</span>
+            <div class="options">
+                <div class="option">ก. ลดอำนาจรัฐ</div>
+                <div class="option correct">ข. เพิ่มความร่วมมือและความมั่นคง</div>
+                <div class="option">ค. ทำให้เกิดสงคราม</div>
+                <div class="option">ง. ลดการพัฒนา</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 38. ข้อใดเป็นลักษณะสำคัญของโลกยุคปัจจุบัน</span>
+            <div class="options">
+                <div class="option">ก. ไม่มีการแข่งขัน</div>
+                <div class="option correct">ข. พึ่งพากันมากขึ้นระหว่างประเทศ</div>
+                <div class="option">ค. แยกตัวเป็นอิสระ</div>
+                <div class="option">ง. ไม่มีองค์กรระหว่างประเทศ</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 39. เหตุใดประเทศมหาอำนาจจึงแข่งขันกันด้านเศรษฐกิจ</span>
+            <div class="options">
+                <div class="option">ก. เพื่อความสนุก</div>
+                <div class="option correct">ข. เพื่อเพิ่มอำนาจและผลประโยชน์</div>
+                <div class="option">ค. เพื่อสันติภาพ</div>
+                <div class="option">ง. เพื่อศาสนา</div>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">ข้อ 40. ข้อใดสรุปความเปลี่ยนแปลงของโลกได้เหมาะสมที่สุด</span>
+            <div class="options">
+                <div class="option">ก. โลกไม่เคยเปลี่ยนแปลง</div>
+                <div class="option">ข. โลกพัฒนาเพราะสงครามเท่านั้น</div>
+                <div class="option correct">ค. โลกเปลี่ยนแปลงจากวิทยาการ เศรษฐกิจ และการเมือง</div>
+                <div class="option">ง. โลกพัฒนาเฉพาะประเทศมหาอำนาจ</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>จัดทำโดย ระบบ AI Collaboration | วิชาประวัติศาสตร์โลก ม.6</p>
+        <button class="no-print" onclick="window.print()" style="padding: 10px 20px; background: var(--primary-color); color: white; border: none; border-radius: 5px; cursor: pointer;">พิมพ์ข้อสอบ / บันทึกเป็น PDF</button>
+    </div>
+</div>
+
+</body>
+</html>
